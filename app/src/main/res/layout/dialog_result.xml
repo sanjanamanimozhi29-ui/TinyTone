@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="320dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FFFFFF"
+    android:gravity="center">
+
+    <!-- Title -->
+    <TextView
+        android:text="🎯 Result"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#1E88E5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Accuracy Meter Label -->
+    <TextView
+        android:id="@+id/tvAccuracyPercent"
+        android:text="0%"
+        android:textSize="48sp"
+        android:textStyle="bold"
+        android:textColor="#1E88E5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Progress Bar -->
+    <ProgressBar
+        android:id="@+id/accuracyBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="20dp"
+        android:max="100"
+        android:progress="0"
+        android:progressTint="#4CAF50"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Result Message -->
+    <TextView
+        android:id="@+id/tvResultMessage"
+        android:text="You're 80% correct!"
+        android:textSize="18sp"
+        android:textColor="#333333"
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Star Message -->
+    <TextView
+        android:id="@+id/tvStarMessage"
+        android:text="⭐ Star Earned!"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- See Analysis Button -->
+    <Button
+        android:id="@+id/btnAnalysis"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="🔍 See Analysis"
+        android:textSize="15sp"
+        android:backgroundTint="#E3F2FD"
+        android:textColor="#1E88E5"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Analysis Panel (hidden by default) -->
+    <LinearLayout
+        android:id="@+id/analysisPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#F5F5F5"
+        android:padding="12dp"
+        android:visibility="gone"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:id="@+id/tvHeard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvVolume"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvPitch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvDuration"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"/>
+    </LinearLayout>
+
+    <!-- Next Word Button -->
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="NEXT WORD ➡️"
+        android:textSize="18sp"
+        android:backgroundTint="#4FC3F7"/>
+
+</LinearLayout>
